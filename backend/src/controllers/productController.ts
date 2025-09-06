@@ -2,7 +2,7 @@ import type { Request, Response } from 'express'
 import prisma from '../config/db';
 
 // GET /products
-export const getAllProducts = async (req: Request, res: Response) => {
+export const getAllProducts = async (_: Request, res: Response) => {
     try {
         const products = await prisma.product.findMany()
         res.json(products)

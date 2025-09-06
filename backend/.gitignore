@@ -1,5 +1,13 @@
-node_modules
-# Keep environment variables out of version control
-.env
+# macOS
+.DS_Store
 
+# Prisma
 /src/generated/prisma
+
+# Project
+/dist
+.env
+/node_modules
+
+# VSCode
+.vscode
